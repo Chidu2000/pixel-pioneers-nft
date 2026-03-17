@@ -117,11 +117,11 @@ Sample metadata is included in [metadata/README.md](./metadata/README.md). For a
 - upload the metadata folder to IPFS
 - set that metadata CID as `BASE_URI` in `.env`
 
-## Suggested next improvements
+<!-- ## Suggested next improvements
 
 - add whitelist minting
 - add per-wallet mint limits
 - upload metadata and artwork to IPFS
 - verify the contract on Etherscan
 - add wallet-specific mint limits
-- display minted NFTs in the frontend
+- display minted NFTs in the frontend -->
