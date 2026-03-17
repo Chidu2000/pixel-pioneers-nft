@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pixel Pioneers NFT</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Syne:wght@700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+    <script src="https://cdn.jsdelivr.net/npm/ethers@6.13.2/dist/ethers.umd.min.js"></script>
+  </head>
+  <body>
+    <main class="shell">
+      <section class="hero">
+        <p class="eyebrow">Ethereum NFT Minting Demo</p>
+        <h1>Pixel Pioneers</h1>
+        <p class="lead">
+          A small ERC-721 collection deployed on Ethereum testnet. Connect a wallet, mint one NFT, and inspect the
+          contract interaction directly in MetaMask and Etherscan.
+        </p>
+        <div class="actions">
+          <button id="connectButton">Connect Wallet</button>
+          <button id="mintButton" class="secondary">Mint NFT</button>
+        </div>
+        <div class="stats">
+          <article>
+            <span>Mint Price</span>
+            <strong id="mintPriceValue">0.01 ETH</strong>
+          </article>
+          <article>
+            <span>Max Supply</span>
+            <strong id="maxSupplyValue">100</strong>
+          </article>
+          <article>
+            <span>Minted</span>
+            <strong id="totalSupplyValue">0</strong>
+          </article>
+        </div>
+        <p id="status" class="status">Set your deployed contract address in <code>frontend/app.js</code>.</p>
+      </section>
+
+      <section class="card-grid">
+        <article class="card accent">
+          <h2>What This Shows</h2>
+          <ul>
+            <li>Solidity ERC-721 implementation</li>
+            <li>Public mint function with ETH payment</li>
+            <li>Owner controls for price and withdrawal</li>
+            <li>Wallet integration with ethers.js</li>
+          </ul>
+        </article>
+        <article class="card">
+          <h2>Recruiter Notes</h2>
+          <p>
+            This project is intentionally basic and portfolio-friendly. It demonstrates end-to-end smart contract work
+            rather than production-grade marketplace features.
+          </p>
+        </article>
+        <article class="card">
+          <h2>Metadata</h2>
+          <p>
+            Sample NFT metadata is included in the <code>metadata/</code> folder so the project can be uploaded to IPFS
+            and connected to the contract base URI.
+          </p>
+        </article>
+      </section>
+    </main>
+
+    <script src="./app.js"></script>
+  </body>
+  </html>

@@ -1,0 +1,20 @@
+{
+  "name": "Pixel Pioneer #1",
+  "description": "A sample NFT from the Pixel Pioneers portfolio collection.",
+  "image": "ipfs://QmReplaceThisWithYourImageCid/1.png",
+  "attributes": [
+    {
+      "trait_type": "Background",
+      "value": "Midnight Grid"
+    },
+    {
+      "trait_type": "Helmet",
+      "value": "Chrome"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Starter"
+    }
+  ]
+}
+
